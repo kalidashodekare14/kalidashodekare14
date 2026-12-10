@@ -9,9 +9,11 @@
 # 💫 About Me :
 I am a Full Stack Developer and passionate problem solver who enjoys building modern, high-performance web applications with clean architecture and scalable infrastructure.
 
-Currently, I work as a Full Stack Developer at AnantNetra Technologies Private Limited, contributing to the development of a scalable SaaS platform across frontend and backend systems. On the frontend, I use Next.js, TypeScript, Tailwind CSS, and ShadCN UI to create clean and responsive interfaces. On the backend, I work with Express.js, Nest.js, PostgreSQL, and Prisma to build reliable server-side systems and APIs. I also use Redis and BullMQ to manage background tasks and Docker to keep application services running smoothly.
+I have completed a Full Stack Developer internship at AnantNetra Technologies Pvt. Ltd., where I gained practical experience contributing to the development of a SaaS platform across frontend and backend systems.
 
-I enjoy solving complex problems with clean, maintainable code. Following solid architecture principles is important to me, and I always write simple code that is easy to read, test, and scale.
+On the frontend, I worked with Next.js, TypeScript, Tailwind CSS, and ShadCN UI to build clean and responsive interfaces. On the backend, I worked with Express.js, NestJS, PostgreSQL, and Prisma to develop reliable server-side systems and APIs. I also gained experience with Redis and BullMQ for background job processing and Docker for containerized application environments.
+
+I enjoy solving complex problems through clean, maintainable code. I value solid software architecture principles and focus on writing simple, readable, testable, and scalable code.
 
 <h3>🛠️ Technologies & Tools</h3>
 <ul>
